@@ -12,6 +12,7 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
+~~~
 import numpy as np
 
 # Step 2: Accept a 2D NumPy array from the user
@@ -33,7 +34,7 @@ print(original_array)
 
 print("\nColumn-wise Sorted 2D Array:")
 print(sorted_array)
-
+~~~
 ## Output
 
 ## Result
